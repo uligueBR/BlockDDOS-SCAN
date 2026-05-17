@@ -63,6 +63,12 @@ FiltraSynRst requires:
 FiltraSynRst (and bash script version) runs under root privileges as
 soon as tcpdump and iptables.
 
+## SOURCE CODE
+
+Source code is avaliable for download at URL:
+
+http://guri.no-ip.org/filtrasynrst/
+
 ## USAGE
 
 An minimum command line is:
@@ -74,7 +80,9 @@ documentation describes a set of arguments.
 
 ## DOCUMETATION
 
-The documention was written in doxygen syntax.
+The documention was written in doxygen syntax and is available at
+
+http://guri.no-ip.org/filtrasynrst/doc/html
 
 ## MANTAINER
 
